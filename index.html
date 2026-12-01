@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="典藏歷屆創作，看見每一屆文創人的靈感如何持續發芽。">
+  <title>拾光・文創系作品典藏</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="拾光文創系，回到首頁">
+      <span class="brand-mark" aria-hidden="true">拾</span>
+      <span class="brand-copy"><strong>拾光・文創系</strong><small>CREATIVE CULTURE ARCHIVE</small></span>
+    </a>
+    <nav aria-label="主要導覽">
+      <a href="#archive">作品典藏</a><a href="#honors">榮譽牆</a><a href="#about">關於系所</a>
+    </nav>
+    <a class="header-cta" href="#archive">探索作品 <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="開啟導覽" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> DEPARTMENT OF CREATIVE CULTURE</p>
+        <h1 id="hero-title">讓每一份創意，<br><span>都有被看見的地方。</span></h1>
+        <p class="hero-description">收藏跨越時間的靈感。從一件作品，認識一個世代；<br class="desktop-only">從一次探索，遇見文化的更多可能。</p>
+        <div class="hero-actions"><a class="button button-dark" href="#archive">瀏覽典藏 <span>↓</span></a><a class="text-link" href="#honors">走進榮譽牆 <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-star">✳</span><span>IDEAS TAKE ROOT.<br>STORIES CARRY ON.</span></div>
+      </div>
+      <div class="hero-art" aria-label="多件色彩繽紛的設計作品組成的創作拼貼">
+        <div class="art-frame art-frame-back"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=680&q=85" alt="調色盤上繽紛的顏料與畫筆" fetchpriority="high"></div>
+        <div class="art-frame art-frame-main"><img src="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=900&q=85" alt="大膽用色的抽象畫作" fetchpriority="high"></div>
+        <div class="art-frame art-frame-small"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=500&q=85" alt="幾何造型建築的光影" fetchpriority="high"></div>
+        <div class="orbit-label">EST.<br><b>創意</b><br>永續發生</div><span class="art-spark spark-a">✳</span><span class="art-spark spark-b">✳</span>
+      </div>
+      <div class="hero-bottom"><span>01 — 作品典藏</span><span>創意，從此刻延續。</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <p class="eyebrow"><span class="eyebrow-line"></span> A LIVING ARCHIVE</p>
+      <div class="intro-grid"><h2>創作，是和世界<br>持續對話的方式。</h2><div class="intro-body"><p>我們相信，每一件作品都記錄著一個時代的提問。這裡典藏學生的創作軌跡與榮耀時刻，邀請你慢慢走進文創人的想像現場。</p><a class="text-link" href="#archive">來認識我們的作品 <span>↗</span></a></div></div>
+      <div class="stats"><div><strong>12<span>+</span></strong><small>創作領域</small></div><div><strong>200<span>+</span></strong><small>典藏作品</small></div><div><strong>∞</strong><small>持續發生的靈感</small></div><p>* 數字為網站示意，正式上線前請依實際資料更新。</p></div>
+    </section>
+
+    <section class="archive section-pad" id="archive">
+      <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> STUDENT WORKS</p><h2>作品典藏<span class="heading-dot">.</span></h2></div><p>每一件作品，都是一段<br>值得再次被看見的旅程。</p></div>
+      <div class="archive-tools"><label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="搜尋作品、作者或關鍵字…" aria-label="搜尋作品、作者或關鍵字"><kbd>/</kbd></label><label class="select-wrap"><span class="sr-only">依畢業年度篩選</span><select id="year-filter"><option value="all">所有年度</option></select><span aria-hidden="true">⌄</span></label><label class="select-wrap"><span class="sr-only">依作品類別篩選</span><select id="category-filter"><option value="all">所有類別</option></select><span aria-hidden="true">⌄</span></label></div>
+      <div class="filter-row"><div class="category-tabs" id="category-tabs" aria-label="作品類別"></div><span class="result-count" id="result-count" aria-live="polite"></span></div>
+      <div class="work-grid" id="work-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>還沒有找到符合條件的作品，試試其他關鍵字吧。</p>
+      <div class="archive-footer"><span>每一段創作，都值得被珍藏。</span><span>ARCHIVE · 2026</span></div>
+    </section>
+
+    <section class="honors section-pad" id="honors">
+      <div class="honors-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> CELEBRATING OUR PEOPLE</p><h2>榮譽牆</h2></div><p>為每一次勇敢的嘗試喝采，<br>也為每一段努力留下名字。</p></div>
+      <div class="honor-grid">
+        <article class="honor-card honor-featured"><span class="honor-mark">✳</span><span class="honor-year">2025 · 國際</span><span class="laurel">✧</span><h3>新銳設計<br>銀獎</h3><p>陳品妤・視覺傳達設計</p><span class="honor-org">TAIWAN INTERNATIONAL DESIGN AWARD</span></article>
+        <article class="honor-card honor-red"><span class="honor-mark">✳</span><span class="honor-year">2024 · 全國</span><span class="laurel">✧</span><h3>金點新秀<br>設計獎</h3><p>林宇軒・文化創意商品</p><span class="honor-org">YOUNG PIN DESIGN AWARD</span></article>
+        <article class="honor-card honor-green"><span class="honor-mark">✳</span><span class="honor-year">2024 · 國際</span><span class="laurel">✧</span><h3>紅點設計<br>概念獎</h3><p>許以安・數位互動設計</p><span class="honor-org">RED DOT AWARD: DESIGN CONCEPT</span></article>
+      </div>
+      <p class="honor-disclaimer">榮譽牆姓名與獎項為版型示意，請取得同意並核對正式名單後再公開。</p>
+    </section>
+
+    <section class="cta-band"><span class="cta-star">✳</span><div><p class="eyebrow">YOUR STORY STARTS HERE</p><h2>下一個被典藏的故事，<br>會不會就是你的？</h2></div><a href="#archive" class="button button-light">走進作品典藏 <span>↗</span></a></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">拾</span><span class="brand-copy"><strong>拾光・文創系</strong><small>CREATIVE CULTURE ARCHIVE</small></span></a><p>典藏創意，讓文化持續發生。</p><div class="footer-links"><a href="#archive">作品典藏</a><a href="#honors">榮譽牆</a><a href="#about">關於系所</a></div><small class="copyright">© 2026 拾光・文創系作品典藏</small></footer>
+
+  <dialog class="work-dialog" id="work-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" aria-label="關閉作品詳細資訊">×</button><div id="dialog-content"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
